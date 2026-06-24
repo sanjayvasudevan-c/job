@@ -1,0 +1,18 @@
+{
+  "languages": [
+    "Javascript",
+    "Python",
+    "Java",
+    "HTML",
+    "CSS",
+    "SQL"
+  ],
+  "skills": [
+    "Docker",
+    "Git"
+  ],
+  "frameworks_and_databases": [],
+  "projects_domains": [
+    "Authentication"
+  ]
+}
